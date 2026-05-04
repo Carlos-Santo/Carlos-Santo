@@ -29,10 +29,11 @@ Busco oportunidades para desenvolver minhas habilidades na área de desenvolvime
 
 ## 🛠️ Tecnologias
 
-- HTML, CSS, JavaScript  
+- HTML, CSS, JavaScript / TypeScript
 - React Native  
-- SQL Server  
-- Git e GitHub  
+- SQL Server / PostgreSQL / MySQL / MongoDB
+- Git e GitHub
+- PHP
 
 ---
 
