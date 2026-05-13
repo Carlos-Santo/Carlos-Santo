@@ -1,4 +1,4 @@
-# Carlos Eduardo Gonçalves do Espírito Santo 👋
+# Carlos Eduardo Gonçalves do Espírito Santo
 
 📍 Jacareí - SP  
 📧 ceges121106@gmail.com  
